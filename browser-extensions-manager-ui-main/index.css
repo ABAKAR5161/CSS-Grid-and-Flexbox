@@ -1,0 +1,151 @@
+body {
+    display: flex; 
+    height: 100%;
+    align-items: center;
+    background-color: hsl(227, 75%, 14%);
+    font-size: 16px;
+    font-family: "Noto Sans", sans-serif;
+    color: hsl(200, 60%, 99%);
+    flex-direction: column;
+}
+header{
+    width: 90vw;
+    height: 5rem;
+    margin: 3rem;
+    padding: 0;
+}
+.navbar{
+   background-color: hsl(226, 25%, 17%);
+   padding: 1rem;
+   display: flex;
+   justify-content: space-between;
+   border-radius: 10px;
+   flex: 1 1;
+}
+.logo {
+    color: hsl(200, 60%, 99%);
+
+}
+.btn-search {
+    background-color: hsl(226, 25%, 17%);
+    padding: 10px;
+    border-radius: 10px;
+}
+.btn-search .search { 
+    width: 20px;
+   
+}
+.hero {
+    width: 90vw;
+    display: flex;
+    justify-content: space-between;
+    margin-left: 15px;    
+}
+.hero ul {
+    display: flex;
+    padding: 10px;
+    flex-basis: 1;
+}
+ul {
+    list-style: none;
+    
+}
+.hero ul li {
+    padding: 8px 20px;
+    background-color: hsl(226, 25%, 17%);
+    margin: 3px;
+    border-radius: 18px;
+
+}
+ul li:hover {
+    background-color: hsl(3, 77%, 44%);
+}
+.container {
+   padding-bottom: 3rem;
+}
+.grid {
+    width: 90vw;
+    display: grid;
+    gap: 10px;
+    grid-template-columns: 550px 550px 550px;
+    grid-template-rows: 200px 200px 200px;
+    margin: 0;
+    padding: 1rem;
+}
+.row {
+    background-color:  hsl(226, 25%, 17%);
+    border-radius: 12px;
+    padding: 1rem;
+    
+}
+.col {
+    display: flex;
+    padding: 10px;
+
+}
+.info {
+    margin-left: 1rem;
+}
+.title {
+    margin: 0;
+}
+.text {
+    margin-top: 0.5rem;
+    color: hsl(0, 2%, 65%);
+    max-width: 20rem;
+}
+
+
+.btn-group {
+    display: flex;
+    justify-content: space-between;
+    padding: 1rem;
+}
+.remove {
+    padding: 10px 15px;
+    border-radius: 15px;
+    border: none;
+    cursor: pointer;
+}
+.remove:hover {
+    background-color: hsl(3, 77%, 44%);
+    color: white;
+}
+.active {
+    background-color: hsl(3, 77%, 44%);
+    border-radius: 10px;
+    padding: 0 10px;
+    border: none;
+    color: white;
+}
+footer {
+    background-color: black;
+    width: 100vw;
+    margin: 0;
+    margin-bottom: 0;
+    height: 5rem;
+    padding: 0;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+@media screen and (max-width: 768px){
+    .grid {
+        display: flex;
+        flex-direction: column;
+    }
+    .hero {
+        flex-direction: column;
+        justify-content: center;
+        align-items: center;
+    }
+
+}
+
+@media screen and (max-width: 1024px){
+    .grid {
+        grid-template-columns: 1fr 1fr;
+    }
+   
+
+}
